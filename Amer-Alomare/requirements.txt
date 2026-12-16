@@ -1,0 +1,6 @@
+# Install the CUDA build of torch first, using scripts/setup.ps1.
+torch==2.7.1
+numpy==1.26.4
+tqdm==4.67.1
+remotezip==0.12.3
+

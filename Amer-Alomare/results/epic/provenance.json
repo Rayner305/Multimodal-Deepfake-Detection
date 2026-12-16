@@ -1,0 +1,19 @@
+{
+  "kind": "real",
+  "manifest_sha256": "be09adc498f6c747e7c7f0bc8f0907726d978062b5f844a0f005ac1e33d3f9c3",
+  "initial_checkpoint_sha256": "71f7b4fdfe153a2ed7f8a4f2fa552662af3909aa009c80f089f8aa0cc45eda85",
+  "config": {
+    "tau": 15,
+    "batch_size": 64,
+    "learning_rate": 1e-05,
+    "epochs": 20,
+    "patience": 5,
+    "seed": 42,
+    "max_frames_per_clip": 256
+  },
+  "backbone_frozen": true,
+  "feature_mode": "cached",
+  "torch_version": "2.7.1+cu128",
+  "initial_checkpoint": "third_party/AVH-Align/checkpoints/AVH-Align_AV1M.pt",
+  "baseline_dev_loss": 3.2243950399866073
+}

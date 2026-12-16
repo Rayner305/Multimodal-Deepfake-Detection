@@ -1,0 +1,17 @@
+/.venv*/
+/third_party/
+/runs/
+/data/
+/tmp/
+__pycache__/
+*.py[cod]
+.env*
+*.mp4
+*.wav
+*.npz
+*.tar
+*.zip
+*.pt
+!/model/best.pt
+.DS_Store
+Thumbs.db

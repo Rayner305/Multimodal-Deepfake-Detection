@@ -1,0 +1,10 @@
+{
+  "tau": 15,
+  "batch_size": 64,
+  "learning_rate": 0.00001,
+  "epochs": 20,
+  "patience": 5,
+  "seed": 42,
+  "max_frames_per_clip": 256
+}
+

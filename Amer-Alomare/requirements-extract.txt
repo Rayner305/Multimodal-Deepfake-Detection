@@ -1,0 +1,20 @@
+# AV-HuBERT's pinned fairseq source is loaded directly for inference.
+# Use Python 3.10 and install torch==2.2.2 from the official CPU wheel index first.
+numpy==1.26.4
+scipy==1.10.1
+opencv-contrib-python==4.10.0.84
+scikit-image==0.24.0
+python-speech-features==0.6
+omegaconf==2.0.6
+hydra-core==1.0.7
+bitarray==3.8.0
+cffi==1.17.1
+regex==2024.11.6
+sacrebleu==2.4.3
+soundfile==0.12.1
+tqdm==4.67.1
+sentencepiece==0.2.0
+editdistance==0.8.1
+tensorboardX==2.6.2.2
+imageio-ffmpeg==0.6.0
+

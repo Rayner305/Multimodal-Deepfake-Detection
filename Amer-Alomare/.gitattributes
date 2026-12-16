@@ -1,0 +1,6 @@
+*.pt binary
+*.gz binary
+*.docx binary
+results/** -text
+scripts/*.py -text
+avsync/*.py -text

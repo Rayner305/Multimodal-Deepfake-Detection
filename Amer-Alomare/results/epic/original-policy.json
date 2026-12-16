@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "kind": "real",
+  "method": "development_real_score_quantiles",
+  "thresholds": [
+    -5.229752127329505,
+    -4.651781360308329,
+    -4.126711734135949,
+    -3.555056914885839
+  ],
+  "quantiles": [
+    0.9,
+    0.95,
+    0.975,
+    0.99
+  ],
+  "smooth_frames": 3,
+  "max_proposals": 100,
+  "manifest_sha256": "be09adc498f6c747e7c7f0bc8f0907726d978062b5f844a0f005ac1e33d3f9c3",
+  "checkpoint_sha256": "71f7b4fdfe153a2ed7f8a4f2fa552662af3909aa009c80f089f8aa0cc45eda85",
+  "dev_clip_ids": [
+    "epic_st_10-02-04-m-026-org-en",
+    "epic_st_25-02-04-p-033-org-it",
+    "epic_st_01-04-04-m-028-org-es"
+  ]
+}

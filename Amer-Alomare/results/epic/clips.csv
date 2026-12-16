@@ -1,0 +1,7 @@
+id,language,group_id,split,source_start_seconds,duration
+epic_st_19-04-04-p-006-org-en,en,EPIC/epic_actor_037,train,26.5,7.96
+epic_st_10-02-04-m-026-org-en,en,EPIC/epic_actor_107,dev,16.666666666666668,8.0
+epic_st_22-07-04-m-047-org-it,it,EPIC/epic_actor_111,train,27.0,8.0
+epic_st_25-02-04-p-033-org-it,it,EPIC/epic_actor_055,dev,38.5,7.96
+epic_st_08-03-04-p-057-org-es,es,EPIC/epic_actor_138,train,26.5,7.96
+epic_st_01-04-04-m-028-org-es,es,EPIC/epic_actor_159,dev,41.333333333333336,7.96

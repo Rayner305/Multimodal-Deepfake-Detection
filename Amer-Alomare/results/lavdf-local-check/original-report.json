@@ -1,0 +1,65 @@
+{
+  "AP": {
+    "0.50": 0.125,
+    "0.75": 0.0,
+    "0.95": 0.0
+  },
+  "AR": {
+    "10": 0.05,
+    "20": 0.05,
+    "50": 0.05,
+    "100": 0.05
+  },
+  "clips": 8,
+  "annotated_segments": 8,
+  "kind": "real",
+  "protocol": "LAV-DF annotation-first AP; all clips including face abstentions",
+  "official_test_complete": false,
+  "manifest_sha256": "efa8383a7d08f46d158b2dfb9d11436c2b05227fd5e413299494a2601e7aa8d2",
+  "feature_sha256": {
+    "test/000000.mp4": "5c7fce148b7059ff209e9bbdbd79e1d57749a90b336c2b73222255ef4e3376eb",
+    "test/000001.mp4": "d2eb22fca9a3f3a721831588a120104b92e90acca0524a8aa1bd6d0fbc5649f3",
+    "test/000002.mp4": "aa37760fdf109b4d26e6d21f36b0bd785c775ab66f200db46cd48c9c9ab5f21c",
+    "test/000006.mp4": "455a60eae2fcfcf835f1d3d4bf013acbc879ae6d98954c6d3159f0d9b659cec3",
+    "test/000003.mp4": "24fa2718f6b64e1ec422558bb4bbe70831edeb194b84b584c7f47d3cc03f31f8",
+    "test/000010.mp4": "c45b03c5437ab7df7a21e823408081a91fc5792c8500d5f06c58889948b4f090",
+    "test/000004.mp4": "f8e60085f4707949d5e556292a68f4c3ce540825e8f4ed07edc7e6354344a979",
+    "test/000008.mp4": "00eb3561ffa2f11832db5cf01b3415ff5441f4161de66e2e82910c682d659681"
+  },
+  "policy": {
+    "schema_version": 1,
+    "kind": "real",
+    "method": "development_real_score_quantiles",
+    "thresholds": [
+      -5.229752127329505,
+      -4.651781360308329,
+      -4.126711734135949,
+      -3.555056914885839
+    ],
+    "quantiles": [
+      0.9,
+      0.95,
+      0.975,
+      0.99
+    ],
+    "smooth_frames": 3,
+    "max_proposals": 100,
+    "manifest_sha256": "be09adc498f6c747e7c7f0bc8f0907726d978062b5f844a0f005ac1e33d3f9c3",
+    "checkpoint_sha256": "71f7b4fdfe153a2ed7f8a4f2fa552662af3909aa009c80f089f8aa0cc45eda85",
+    "dev_clip_ids": [
+      "epic_st_10-02-04-m-026-org-en",
+      "epic_st_25-02-04-p-033-org-it",
+      "epic_st_01-04-04-m-028-org-es"
+    ]
+  },
+  "checkpoint_sha256": "71f7b4fdfe153a2ed7f8a4f2fa552662af3909aa009c80f089f8aa0cc45eda85",
+  "coverage": {
+    "assessed": 8
+  },
+  "assessed_by_category": {
+    "audio=False,video=False": 2,
+    "audio=True,video=True": 2,
+    "audio=False,video=True": 2,
+    "audio=True,video=False": 2
+  }
+}

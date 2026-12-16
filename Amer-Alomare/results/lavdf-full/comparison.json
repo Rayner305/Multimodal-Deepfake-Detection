@@ -1,0 +1,32 @@
+{
+  "kind": "real",
+  "clips": 26100,
+  "AP_change_percentage_points": {
+    "0.50": 1.0489731680655336,
+    "0.75": 0.2446423264612134,
+    "0.95": 0.0010854090206024291
+  },
+  "original_AP_percent": {
+    "0.50": 1.7424398224219195,
+    "0.75": 0.2425210219570235,
+    "0.95": 0.0011234678077653246
+  },
+  "finetuned_AP_percent": {
+    "0.50": 2.791412990487453,
+    "0.75": 0.4871633484182369,
+    "0.95": 0.002208876828367754
+  },
+  "original_report_sha256": "29e9d545a1c0595e86b352dc052d34f23ae4ed7570a36dbad6b2429c73261d52",
+  "finetuned_report_sha256": "cd98f7a07a597195f0bfeee45127388abe4f7091d94ead9e226a163715b02216",
+  "scope": "official_test",
+  "coverage": {
+    "assessed": 18305,
+    "insufficient_face_coverage": 7795
+  },
+  "assessed_by_category": {
+    "audio=False,video=False": 4782,
+    "audio=True,video=True": 4485,
+    "audio=False,video=True": 4536,
+    "audio=True,video=False": 4502
+  }
+}

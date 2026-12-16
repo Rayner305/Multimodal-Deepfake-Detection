@@ -1,0 +1,70 @@
+{
+  "scope": "small_batch",
+  "manifest_sha256": "efa8383a7d08f46d158b2dfb9d11436c2b05227fd5e413299494a2601e7aa8d2",
+  "metadata_sha256": "96d5f79bef1aa92f0b8d0f803a48ff0e9935ccf463b688ec2b58a751e5a89251",
+  "backbone_sha256": "2689a9e9e8d601b30f9181342017dc0215669990732d8920ac7065c88f81d954",
+  "policies": {
+    "original": {
+      "schema_version": 1,
+      "kind": "real",
+      "method": "development_real_score_quantiles",
+      "thresholds": [
+        -5.229752127329505,
+        -4.651781360308329,
+        -4.126711734135949,
+        -3.555056914885839
+      ],
+      "quantiles": [
+        0.9,
+        0.95,
+        0.975,
+        0.99
+      ],
+      "smooth_frames": 3,
+      "max_proposals": 100,
+      "manifest_sha256": "be09adc498f6c747e7c7f0bc8f0907726d978062b5f844a0f005ac1e33d3f9c3",
+      "checkpoint_sha256": "71f7b4fdfe153a2ed7f8a4f2fa552662af3909aa009c80f089f8aa0cc45eda85",
+      "dev_clip_ids": [
+        "epic_st_10-02-04-m-026-org-en",
+        "epic_st_25-02-04-p-033-org-it",
+        "epic_st_01-04-04-m-028-org-es"
+      ]
+    },
+    "finetuned": {
+      "schema_version": 1,
+      "kind": "real",
+      "method": "development_real_score_quantiles",
+      "thresholds": [
+        -5.322299853960672,
+        -4.758364729086558,
+        -4.232858035961787,
+        -3.634227637449906
+      ],
+      "quantiles": [
+        0.9,
+        0.95,
+        0.975,
+        0.99
+      ],
+      "smooth_frames": 3,
+      "max_proposals": 100,
+      "manifest_sha256": "be09adc498f6c747e7c7f0bc8f0907726d978062b5f844a0f005ac1e33d3f9c3",
+      "checkpoint_sha256": "12532c62d9a6cf8f016cdad36c6ac7da1e694e49e51af9e6ccb6a52d48c39639",
+      "dev_clip_ids": [
+        "epic_st_10-02-04-m-026-org-en",
+        "epic_st_25-02-04-p-033-org-it",
+        "epic_st_01-04-04-m-028-org-es"
+      ]
+    }
+  },
+  "clips": 8,
+  "torch": "2.7.1+cu128",
+  "device": "NVIDIA GeForce RTX 5060 Ti",
+  "implementation_sha256": {
+    "run_lavdf_gpu.py": "476f3de2c095e52e45ac8a4bab9caf9f4a862dfa2b543030f2480fca05bbc890",
+    "prepare_media.py": "10eec38b0a00bada116b262d71610117a039185b60c976c1ad7cd13f3f25e553",
+    "extract_features.py": "c5cef6c7ac70419d4a20b4b6208ac5126fab920a4a48655ca2c1c2b5ea538667",
+    "inference.py": "ee395b195c7788ae4207609c5421bf377b77c3b565498dc6ce0bd92abba842f1",
+    "evaluation.py": "ede879e56a235b37eb55eb38e3c4e0bcb09edb3b6f099748011272bc869ef0f5"
+  }
+}

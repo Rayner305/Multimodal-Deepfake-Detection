@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "kind": "real",
+  "records": [
+    {
+      "id": "replace-with-actual-clip-id",
+      "source": "ViSpeR",
+      "language": "ar",
+      "group_id": "replace-with-speaker-or-source-recording-id",
+      "split": "train",
+      "media_path": "../data/raw/visper/replace-me.mp4",
+      "feature_path": "../data/features/visper/replace-me.npz",
+      "fps": 25,
+      "duration": 10.0,
+      "segments": []
+    }
+  ]
+}
+
