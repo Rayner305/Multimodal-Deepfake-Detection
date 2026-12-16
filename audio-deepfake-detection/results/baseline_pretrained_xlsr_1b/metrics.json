@@ -1,0 +1,47 @@
+{
+  "model_key": "baseline_pretrained_xlsr_1b",
+  "display_name": "النموذج الأصلي (قبل التدريب)",
+  "trained_on_eval_data": false,
+  "notes": "Original released checkpoint before fine-tuning (inverted label polarity before correction)",
+  "validation_thresholds": {
+    "eer_threshold": 0.0015440676361322403,
+    "fpr_1pct_threshold": 0.2422056347131729,
+    "fpr_5pct_threshold": 0.1578495353460312
+  },
+  "test_metrics_at_frozen_threshold": {
+    "roc_auc": 0.2404,
+    "eer_percent": 70.5,
+    "average_precision": 0.3557,
+    "accuracy": 0.326,
+    "balanced_accuracy": 0.326,
+    "real_precision": 0.3701,
+    "real_recall": 0.496,
+    "real_f1": 0.4239,
+    "fake_precision": 0.2364,
+    "fake_recall": 0.156,
+    "fake_f1": 0.188,
+    "macro_f1": 0.3059,
+    "confusion_matrix": {
+      "TN": 248,
+      "FP": 252,
+      "FN": 422,
+      "TP": 78
+    },
+    "fpr": 0.504,
+    "fnr": 0.844
+  },
+  "speed_metrics": {
+    "prep_time_ms_mean": 3.76,
+    "inference_time_ms_mean": 72.7,
+    "total_time_ms_mean": 76.46,
+    "real_time_factor_rtf": 0.0145
+  },
+  "resource_metrics": {
+    "device": "Tesla T4",
+    "total_parameters": 964139650,
+    "parameters_millions": 964.14,
+    "weight_size_mb": 3683.25,
+    "peak_vram_mb": 2157.72
+  },
+  "failed_clips_count": 0
+}

@@ -1,0 +1,11 @@
+{
+  "frozen_threshold": 0.9239,
+  "dev_threshold_metrics": {
+    "roc_auc": 0.9173,
+    "eer_percent": 17.49,
+    "threshold": 0.9239,
+    "fake_recall": 0.8253,
+    "false_positive_rate": 0.175,
+    "clips_evaluated": 1607
+  }
+}

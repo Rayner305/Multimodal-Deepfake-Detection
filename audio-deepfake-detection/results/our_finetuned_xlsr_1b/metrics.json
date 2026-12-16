@@ -1,0 +1,133 @@
+{
+  "model_key": "our_finetuned_xlsr_1b",
+  "display_name": "نموذجنا (XLS-R-1B Fine-Tuned)",
+  "trained_on_eval_data": false,
+  "notes": "Fine-tuned head + blocks 44-47 in FP16 on EchoFake",
+  "validation_thresholds": {
+    "eer_threshold": 0.4336143732070923,
+    "fpr_1pct_threshold": 0.5005989074707031,
+    "fpr_5pct_threshold": 0.26424533128738403
+  },
+  "test_metrics_at_frozen_threshold": {
+    "roc_auc": 0.9991,
+    "eer_percent": 1.7,
+    "average_precision": 0.9991,
+    "accuracy": 0.941,
+    "balanced_accuracy": 0.941,
+    "real_precision": 1.0,
+    "real_recall": 0.882,
+    "real_f1": 0.9373,
+    "fake_precision": 0.8945,
+    "fake_recall": 1.0,
+    "fake_f1": 0.9443,
+    "macro_f1": 0.9408,
+    "confusion_matrix": {
+      "TN": 441,
+      "FP": 59,
+      "FN": 0,
+      "TP": 500
+    },
+    "fpr": 0.118,
+    "fnr": 0.0
+  },
+  "low_fpr_operating_points": {
+    "target_val_fpr_1pct": {
+      "threshold": 0.500599,
+      "test_fake_recall": 0.998,
+      "test_actual_fpr": 0.094,
+      "test_fake_precision": 0.9139
+    },
+    "target_val_fpr_5pct": {
+      "threshold": 0.264245,
+      "test_fake_recall": 1.0,
+      "test_actual_fpr": 0.166,
+      "test_fake_precision": 0.8576
+    }
+  },
+  "confidence_intervals_95pct": {
+    "roc_auc": [
+      0.9983,
+      0.9997
+    ],
+    "eer_percent": [
+      0.8,
+      2.4
+    ],
+    "average_precision": [
+      0.9984,
+      0.9997
+    ],
+    "fake_f1": [
+      0.9328,
+      0.957
+    ],
+    "fake_recall": [
+      1.0,
+      1.0
+    ]
+  },
+  "speed_metrics": {
+    "prep_time_ms_mean": 3.5,
+    "prep_time_ms_median": 3.46,
+    "prep_time_ms_p95": 5.6,
+    "inference_time_ms_mean": 70.71,
+    "inference_time_ms_median": 70.56,
+    "inference_time_ms_p95": 102.41,
+    "total_time_ms_mean": 74.21,
+    "total_time_ms_median": 74.08,
+    "total_time_ms_p95": 106.8,
+    "real_time_factor_rtf": 0.01408
+  },
+  "resource_metrics": {
+    "device": "Tesla T4",
+    "total_parameters": 964139650,
+    "parameters_millions": 964.14,
+    "weight_size_mb": 2027.03,
+    "peak_vram_mb": 2158.72,
+    "process_ram_mb": 1732.56,
+    "ram_delta_mb": 964.07
+  },
+  "subgroup_breakdowns": {
+    "dataset": {
+      "XMAD-Bench-English": {
+        "count": 1000,
+        "real_count": 500,
+        "fake_count": 500,
+        "accuracy": 0.941,
+        "roc_auc": 0.9991,
+        "fake_recall": 1.0,
+        "fake_f1": 0.9443
+      }
+    },
+    "duration_bucket": {
+      "short_<3s": {
+        "count": 63,
+        "real_count": 25,
+        "fake_count": 38,
+        "accuracy": 0.9683,
+        "roc_auc": 0.9979,
+        "fake_recall": 1.0,
+        "fake_f1": 0.9744
+      },
+      "medium_3_6s": {
+        "count": 629,
+        "real_count": 243,
+        "fake_count": 386,
+        "accuracy": 0.938,
+        "roc_auc": 0.9991,
+        "fake_recall": 1.0,
+        "fake_f1": 0.9519
+      },
+      "long_>6s": {
+        "count": 308,
+        "real_count": 232,
+        "fake_count": 76,
+        "accuracy": 0.9416,
+        "roc_auc": 0.9994,
+        "fake_recall": 1.0,
+        "fake_f1": 0.8941
+      }
+    }
+  },
+  "failed_clips_count": 0
+}

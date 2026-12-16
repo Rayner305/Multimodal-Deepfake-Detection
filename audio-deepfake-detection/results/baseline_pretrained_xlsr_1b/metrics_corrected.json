@@ -1,0 +1,81 @@
+{
+  "model_key": "baseline_pretrained_xlsr_1b_corrected",
+  "checkpoint_id2label": {
+    "0": "LABEL_0",
+    "1": "LABEL_1"
+  },
+  "corrected_eer_threshold": 0.998456,
+  "test_metrics_at_frozen_threshold": {
+    "roc_auc": 0.7596,
+    "eer_percent": 29.5,
+    "average_precision": 0.7499,
+    "accuracy": 0.674,
+    "balanced_accuracy": 0.674,
+    "real_precision": 0.7636,
+    "real_recall": 0.504,
+    "real_f1": 0.6072,
+    "fake_precision": 0.6299,
+    "fake_recall": 0.844,
+    "fake_f1": 0.7214,
+    "macro_f1": 0.6643,
+    "confusion_matrix": {
+      "TN": 252,
+      "FP": 248,
+      "FN": 78,
+      "TP": 422
+    },
+    "fpr": 0.496,
+    "fnr": 0.156
+  },
+  "confidence_intervals_95pct": {
+    "roc_auc": [
+      0.7297,
+      0.7876
+    ],
+    "average_precision": [
+      0.7166,
+      0.784
+    ],
+    "eer_percent": [
+      26.8,
+      32.5
+    ],
+    "fake_f1": [
+      0.7003,
+      0.7423
+    ],
+    "fake_recall": [
+      0.814,
+      0.874
+    ]
+  },
+  "duration_subgroups": {
+    "short_<3s": {
+      "count": 63,
+      "real_count": 25,
+      "fake_count": 38,
+      "accuracy": 0.4603,
+      "roc_auc": 0.4811,
+      "fake_recall": 0.3947,
+      "fake_f1": 0.4688
+    },
+    "medium_3_6s": {
+      "count": 629,
+      "real_count": 243,
+      "fake_count": 386,
+      "accuracy": 0.7027,
+      "roc_auc": 0.7294,
+      "fake_recall": 0.8808,
+      "fake_f1": 0.7843
+    },
+    "long_>6s": {
+      "count": 308,
+      "real_count": 232,
+      "fake_count": 76,
+      "accuracy": 0.6591,
+      "roc_auc": 0.8262,
+      "fake_recall": 0.8816,
+      "fake_f1": 0.5607
+    }
+  }
+}

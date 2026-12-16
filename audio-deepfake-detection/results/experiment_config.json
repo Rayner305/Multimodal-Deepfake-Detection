@@ -1,0 +1,39 @@
+{
+  "timestamp": "2026-12-11T12:30:48",
+  "device": "Tesla T4",
+  "random_seed": 42,
+  "n_bootstrap": 1000,
+  "validation_clips": 998,
+  "external_test_clips": 1000,
+  "datasets_included": {
+    "XMAD-Bench-English": 1000
+  },
+  "test_class_balance": {
+    "0": 500,
+    "1": 500
+  },
+  "models": [
+    {
+      "model_key": "our_finetuned_xlsr_1b",
+      "display_name": "نموذجنا (XLS-R-1B Fine-Tuned)",
+      "repo_or_path": "thegoatcc/xls-r-1b-antideepfake-finetuned",
+      "loader_type": "hf_standard",
+      "sample_rate": 16000,
+      "window_sec": 4.0,
+      "stride_sec": 2.0,
+      "trained_on_eval_data": false,
+      "notes": "Fine-tuned head + blocks 44-47 in FP16 on EchoFake"
+    },
+    {
+      "model_key": "baseline_pretrained_xlsr_1b",
+      "display_name": "النموذج الأصلي (قبل التدريب)",
+      "repo_or_path": "SpeechAntiSpoofingBenchmarks/XLS-R-1B-AntiDeepfake-NDA",
+      "loader_type": "fairseq_nda_remap",
+      "sample_rate": 16000,
+      "window_sec": 4.0,
+      "stride_sec": 2.0,
+      "trained_on_eval_data": false,
+      "notes": "Original released checkpoint before fine-tuning"
+    }
+  ]
+}

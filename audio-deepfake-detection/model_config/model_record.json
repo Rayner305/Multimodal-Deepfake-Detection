@@ -1,0 +1,19 @@
+{
+  "timestamp": "2026-11-26T21:50:54",
+  "model": "XLS-R-1B AntiDeepfake-NDA (fine-tuned head + blocks 44-47, FP16)",
+  "best_dev_checkpoint_metrics": {
+    "epoch": 4,
+    "roc_auc": 0.9309,
+    "eer_percent": 16.25
+  },
+  "frozen_threshold": 0.9239,
+  "dev_threshold_metrics": {
+    "roc_auc": 0.9173,
+    "eer_percent": 17.49,
+    "threshold": 0.9239,
+    "fake_recall": 0.8253,
+    "false_positive_rate": 0.175,
+    "clips_evaluated": 1607
+  },
+  "external_results": []
+}
