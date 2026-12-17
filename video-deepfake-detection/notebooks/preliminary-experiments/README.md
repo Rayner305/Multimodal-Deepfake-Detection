@@ -4,19 +4,19 @@ The files below were checked against their saved outputs and the experiment audi
 
 | Notebook | Verified scope |
 | --- | --- |
-| [02](02_Face_Deepfake_Optical_Flow%20(2).ipynb) | Full run; 700 FF++ c23 and 518 Celeb-DF v2 videos. Keep this export instead of the earlier smoke export `(1)`. |
-| [04](04_Face_Deepfake_Spatial_Frequency%20(1).ipynb) | Full DCT ablation (700 internal / 518 external). |
-| [06](06_Face_Deepfake_Final_Comparison%20(1).ipynb) | Full saved-prediction comparison across 01, 05 and 07 (700 / 518). The strongest tested architecture by external AUROC was 05; the same-session GPU speed comparison remains incomplete. |
-| [08](08_Face_Deepfake_R3D18_Feature_Combinations%20(1).ipynb) | Full feature-combination ablations. Compare paired cohorts separately from operational scoring with fallbacks. |
-| [09](09_Face_Deepfake_R3D18_Score_Only_Calibration%20(1).ipynb) | Full calibration study; AUROC was unchanged. Calibration is not a ranking gain. |
-| [10](10_Face_Deepfake_R3D18_SRM_Filters%20(1).ipynb) | Full SRM ablation. External AUROC decreased by 0.84 percentage points versus the paired score-only control. |
-| [11](11_Face_Deepfake_R3D18_Spatial_FFT%20(1).ipynb) | Full FFT ablation. The separate direct FFT-versus-SRM comparison was blocked and has no verified result. |
-| [12A](12A_Face_Deepfake_R3D18_32_vs_64_Pilot%20(1).ipynb) | Pilot only: 100 external videos, AUROC 0.6936 vs. 0.7028. The interval for the difference includes zero. |
-| [13](13_FTCN_Official_Checkpoint_Smoke_Test%20(3).ipynb) | Official-checkpoint pilot only: 49 of 50 external videos scored, AUROC 0.8467 on those 49. Not comparable to the 518-video results and not the locally trained FTCN experiment (07). |
+| [02](02_Face_Deepfake_Optical_Flow%20%282%29.ipynb) | Full run; 700 FF++ c23 and 518 Celeb-DF v2 videos. Keep this export instead of the earlier smoke export `(1)`. |
+| [04](04_Face_Deepfake_Spatial_Frequency%20%281%29.ipynb) | Full DCT ablation (700 internal / 518 external). |
+| [06](06_Face_Deepfake_Final_Comparison%20%281%29.ipynb) | Full saved-prediction comparison across 01, 05 and 07 (700 / 518). The strongest tested architecture by external AUROC was 05; the same-session GPU speed comparison remains incomplete. |
+| [08](08_Face_Deepfake_R3D18_Feature_Combinations%20%281%29.ipynb) | Full feature-combination ablations. Compare paired cohorts separately from operational scoring with fallbacks. |
+| [09](09_Face_Deepfake_R3D18_Score_Only_Calibration%20%281%29.ipynb) | Full calibration study; AUROC was unchanged. Calibration is not a ranking gain. |
+| [10](10_Face_Deepfake_R3D18_SRM_Filters%20%281%29.ipynb) | Full SRM ablation. External AUROC decreased by 0.84 percentage points versus the paired score-only control. |
+| [11](11_Face_Deepfake_R3D18_Spatial_FFT%20%281%29.ipynb) | Full FFT ablation. The separate direct FFT-versus-SRM comparison was blocked and has no verified result. |
+| [12A](12A_Face_Deepfake_R3D18_32_vs_64_Pilot%20%281%29.ipynb) | Pilot only: 100 external videos, AUROC 0.6936 vs. 0.7028. The interval for the difference includes zero. |
+| [13](13_FTCN_Official_Checkpoint_Smoke_Test%20%283%29.ipynb) | Official-checkpoint pilot only: 49 of 50 external videos scored, AUROC 0.8467 on those 49. Not comparable to the 518-video results and not the locally trained FTCN experiment (07). |
 
 ## Full-test architecture results
 
-Video-level AUROC from [Notebook 06](06_Face_Deepfake_Final_Comparison%20(1).ipynb) on the same 700 FF++ c23 internal videos and 518 Celeb-DF v2 external videos.
+Video-level AUROC from [Notebook 06](06_Face_Deepfake_Final_Comparison%20%281%29.ipynb) on the same 700 FF++ c23 internal videos and 518 Celeb-DF v2 external videos.
 
 | Experiment | FF++ c23 internal | Celeb-DF v2 external |
 | --- | ---: | ---: |
